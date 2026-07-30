@@ -1,0 +1,167 @@
+/* =============================== root ===============================*/
+html, 
+body, 
+#root {
+    margin: 0;
+    min-height: 100%;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+*, 
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* ========================= ALL DIVs ====================================*/
+
+.user_comp_services_page_div{
+    background-image: url("./user_Pages_IMGs/user_comp_services_page_img.png");
+    min-height: 100vh;
+    width: 100vw;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+
+    gap: 32vh;
+
+}
+
+.inner_div{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-left: 10px;
+    align-items: flex-start;
+}
+
+.cart_msg_popUp_div{
+    position: fixed;
+    top: 70%;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 9999;
+
+    min-width: 300px;
+    padding: 16px 24px;
+
+    background-color: white;
+    color: #2450A7;
+
+    border: 2px solid black;
+    border-radius: 10px;
+
+    text-align: center;
+    font-weight: bold;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.cart_msg_popUp_div p {
+    margin: 0;
+}
+
+
+
+/* ========================= ALL TXTs ====================================*/
+
+.info_msg_txt_div{
+    margin-top: 100px;
+}
+
+
+h2, h3, h4{
+    font-size: 25px;
+    color: #144896;
+    font-size: 15px;
+}
+
+h1 {
+    color: azure;
+}
+
+.user_side_panel{
+    position: absolute;
+
+    left: 150px; /* places div to the right of the button */
+    top: 50%; 
+    transform: translateY(-50%);
+
+    width: 450px;
+    height: 200px;
+    padding: 15px;
+
+    background: azure;
+    border: 2px solid black;
+    border-radius: 10px;
+
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    z-index: 100;
+    color: black;
+
+    margin-top: 15px;
+    margin-left: 57px;
+
+}
+
+.user_nav_div1{
+   display: flex;
+   flex-direction: row;
+   position: absolute;
+   top: 5px;
+   left: 72%;
+   gap: 10px;
+}
+
+/* ========================= ALL BTTNs ====================================*/
+
+
+.user_back_home_bttn_div{
+    position: absolute;
+    top: 90%;
+    left: 45%;
+}
+
+.user_comp_service_desc_txt{
+    color: #2450A7;
+}
+
+.add_comp_service_bttn{
+    cursor: pointer;
+    opacity: 1;
+}
+
+.add_comp_service_bttn:disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+/* ========================= ALL popups ====================================*/
+
+.service_added_popup{
+    width: 450px;
+    border-radius: 18px;
+}
+
+.service_added_popup .swal2-title {
+    color: #2450A7;
+}
+
+.service_added_popup .swal2-success-line-tip, 
+.service_added_popup .swal2-success-line-long {
+    background-color: #2450A7 !important;
+}
+
+.service_added_popup .swal2-success-ring {
+    border-color: #2450A7 !important;
+}
+
+.service_added_popup .swal2-html-container {
+    color: #2450A7;
+}

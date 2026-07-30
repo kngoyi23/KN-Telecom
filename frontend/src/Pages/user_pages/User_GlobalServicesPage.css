@@ -1,0 +1,212 @@
+
+
+/* ========================= ALL DIVs ====================================*/
+
+.user_global_services_page_div{
+    background-image: url("../../images/GlobalServicesPage_img.png");
+    min-height: 100vh;
+    width: 100%;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 7vh;
+
+    position: relative;
+    overflow: hidden;
+
+}
+
+.user_globe_img_div{
+    position: absolute;
+    
+    width: 600px;
+    height: 600px;
+
+    top: 45%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+}
+
+.user_icon{
+    position: absolute;
+
+    width: 60px;
+    height: 60px;
+
+    background: blueviolet;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.user_icon_div1, 
+.user_icon_div2,
+.user_icon_div3,
+.user_icon_div4,
+.user_icon_div5,
+.user_icon_div6,
+.user_icon_div7 {
+    position: absolute;
+
+    width: 85px;
+    height: 70px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    cursor: pointer;
+
+}
+
+.user_icon_div1{
+    top: -5px;
+    right: -30px;
+    transform: translateX(-50%);
+}
+
+.user_icon_div2{
+    top: 280px;
+    right: -155px;
+    transform: translateX(-50%);
+}
+
+.user_icon_div3{
+    top: 600px;
+    right: 15px;
+    transform: translateX(-50%);
+}
+
+.user_icon_div4{
+    top: 690px;
+    right: 280px;
+    transform: translateX(-50%);
+}
+
+.user_icon_div5{
+    top: 520px;
+    right: 560px;
+    transform: translateX(-50%);
+}
+
+.user_icon_div6{
+    top: 280px;
+    right: 640px;
+    transform: translateX(-50%);
+}
+
+.user_icon_div7{
+    top: -20px;
+    right: 530px;
+    transform: translateX(-50%);
+}
+
+.user_description_div{
+    position: absolute;
+    background: white;
+    min-height: 220px;
+    width: 330px;
+    top: 33%;
+    left: 20%;
+    border-radius: 25px;
+    border: 3px solid #256091;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.user_backHomeGlobal_div{
+    margin-top: 20px;
+}
+
+.user_icon_container {
+    position: absolute;
+    width: 85px;
+    height: 70px;
+    cursor: pointer;
+}
+
+.user_add_service_div {
+    position: absolute;
+    left: calc(100% - 10px);
+    top: 50%;
+    transform: translateY(-50%);
+
+    padding: 8px 12px;
+    color: #256091;
+    border-radius: 10px;
+    white-space: nowrap;
+
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.2s ease;
+
+    z-index: 20;
+}
+
+.user_icon_container:hover .user_add_service_div {
+    opacity: 1;
+    visibility: visible;
+}
+
+.user_add_service_left{
+    left: auto;
+    right: calc(100% - 10px);
+}
+
+.user_nav_div2{
+    display: flex;
+   flex-direction: row;
+   position: absolute;
+   top: 5px;
+   left: 75%;
+   gap: 10px;
+}
+
+/* ========================= ALL TXTs ====================================*/
+
+.user_description_div h2,
+.user_description_div p {
+    margin-top: 15px;
+    color: #256091;
+}
+
+/* ========================= ALL IMGs ====================================*/
+
+.user_img_logo{
+    border-radius: 20px;
+    height: 70px;
+    width: 85px;
+}
+
+/* ========================= ALL popups ====================================*/
+
+.service_added_popup{
+    width: 450px;
+    border-radius: 18px;
+}
+
+.service_added_popup .swal2-title {
+    color: #2450A7;
+}
+
+.service_added_popup .swal2-success-line-tip, 
+.service_added_popup .swal2-success-line-long {
+    background-color: #2450A7 !important;
+}
+
+.service_added_popup .swal2-success-ring {
+    border-color: #2450A7 !important;
+}
+
+.service_added_popup .swal2-html-container {
+    color: #2450A7;
+}

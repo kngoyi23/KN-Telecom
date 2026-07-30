@@ -1,0 +1,13 @@
+
+/*=============================== ALL DIVs ===========================*/
+
+.user_creation_div {
+    position: fixed;
+    bottom: 20px; 
+    left: 50%; /* move to center horizontally */
+    transform: translateX(-50%);
+
+    display: flex; 
+    flex-direction: column;
+    gap: 10px;
+}

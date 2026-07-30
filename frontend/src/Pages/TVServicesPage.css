@@ -1,0 +1,70 @@
+
+
+/* ========================= ALL DIVs ====================================*/
+
+.tv_services_page_div{
+    background-image: url("../images/TVServicesPage_IMG.png");
+    min-height: 100vh;
+    width: 100vw;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: row;
+
+    gap: 32vh;
+
+}
+
+.tv_plans_menu_div{
+    display: flex;
+    flex-direction: row;
+    position: absolute;
+    top: 2%;
+    left: 12%;
+    width: 80%;
+    gap: 10px;
+}
+
+.tv_plan_desc_div{
+    position: absolute;
+    background: black;
+    top: 22%;
+    left: 17%;
+    width: 70%;
+    height: 25%;
+    border-radius: 15px;
+}
+
+
+/* ========================= ALL TXTs ====================================*/
+
+h2{
+    font-size: 25px;
+    color: black;
+}
+
+h1, h3 {
+    color: azure;
+}
+
+.tv_plan_desc_txt{
+    color: azure;
+}
+
+.back_home_bttn_txt{
+    margin-top: 5px;
+}
+
+/* ========================= ALL BTTNs ====================================*/
+
+.back_home_bttn{
+    position: absolute;
+    top: 80%;
+    left: 42%;
+    width: 20%;
+    height: 8%;
+    border-radius: 15px;
+}

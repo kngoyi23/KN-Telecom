@@ -1,0 +1,125 @@
+
+
+/* ========================= ALL DIVs ====================================*/
+
+.User_InternetServicesPage_main_div{
+    background-image: url("./user_Pages_IMGs/User_Internet_Services_PageIMG.png");
+    min-height: 100vh;
+    width: 100vw;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: row;
+
+    gap: 32vh;
+    align-items: center;
+
+}
+
+.user_packages_table_div{
+    position: absolute;
+    left: 5%;
+    top: 5%;
+}
+
+.user_description_box{
+    margin-top: 20px;
+    color: #2450A7;
+}
+
+.user_internet_desc_div{
+    position: absolute;
+    top: 48%;
+    background: white;
+    width: 50%;
+    height: 20%;
+    border-radius: 15px;
+    border: solid #2450A7;
+}
+
+.user_internet_desc_div{
+    position: absolute;
+    left: 5%;
+    top: 45%;
+}
+
+.internet_nav_bttns{
+    position: absolute;
+    top: 85%;
+    left: 5%;
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+/* ========================= ALL TXTs ====================================*/
+
+h2{
+    font-size: 25px;
+    color: black;
+}
+
+h1, h2, h3 {
+    color: azure;
+}
+
+.user_desc_box_txt{
+    color:#2450A7;
+}
+
+.user_top_msg_txt{
+    color: #2450A7;
+    margin-bottom: 15px;
+    margin-left: -270px;
+}
+
+.internet_addServ_txt{
+    margin-top: 5px;
+}
+
+/* ========================= ALL TABLEs ====================================*/
+
+.user_internet_packages_table{
+    border: 3px solid #2450A7;
+    background: white;
+    border-collapse: separate;
+    border-spacing: 2px;
+    width: 500px;
+    table-layout: fixed;
+    border-radius: 10px;
+    overflow: hidden;
+    
+}
+
+.user_internet_packages_table th, 
+.user_internet_packages_table td {
+    border: 3px solid #2450A7;
+    padding: 10px;
+    text-align: left;
+    color: #2450A7;
+    width: 150px;
+}
+
+/* ========================= ALL BUTTONs ====================================*/
+.user_description_bttn{
+    font-size: 10px;
+    font-weight: bold;
+}
+
+.user_back_home_bttn{
+    position: absolute;
+    left: 40%;
+}
+
+.internet_addServ_bttn{
+    height: 50px;
+    margin-top: -4px;
+}
+
+.internet_user_back_home_bttn{
+    height: 80px;
+    border: 3px solid white;
+}

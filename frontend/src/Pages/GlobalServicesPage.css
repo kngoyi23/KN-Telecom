@@ -1,0 +1,124 @@
+
+
+/* ========================= ALL DIVs ====================================*/
+
+.global_services_page_div{
+    background-image: url("../images/GlobalServicesPage_img.png");
+    min-height: 100vh;
+    width: 100%;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 7vh;
+
+    position: relative;
+
+}
+
+.globe_img_div{
+    position: absolute;
+    
+    width: 600px;
+    height: 600px;
+
+    top: 45%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+}
+
+.icon{
+    position: absolute;
+
+    width: 60px;
+    height: 60px;
+
+    background: blueviolet;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.icon_div1{
+    top: -5px;
+    right: -30px;
+    transform: translateX(-50%);
+}
+
+.icon_div2{
+    top: 280px;
+    right: -155px;
+    transform: translateX(-50%);
+}
+
+.icon_div3{
+    top: 600px;
+    right: 15px;
+    transform: translateX(-50%);
+}
+
+.icon_div4{
+    top: 690px;
+    right: 280px;
+    transform: translateX(-50%);
+}
+
+.icon_div5{
+    top: 520px;
+    right: 560px;
+    transform: translateX(-50%);
+}
+
+.icon_div6{
+    top: 280px;
+    right: 640px;
+    transform: translateX(-50%);
+}
+
+.icon_div7{
+    top: -20px;
+    right: 530px;
+    transform: translateX(-50%);
+}
+
+.description_div{
+    position: absolute;
+    background: white;
+    height: 220px;
+    width: 330px;
+    top: 33%;
+    left: 20%;
+    border-radius: 25px;
+    border: 3px solid #256091;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.backHomeGlobal_div{
+    margin-top: 20px;
+}
+
+/* ========================= ALL TXTs ====================================*/
+
+.description_div h2,
+.description_div p {
+    margin-top: 15px;
+    color: #256091;
+}
+
+/* ========================= ALL IMGs ====================================*/
+
+.img_logo{
+    border-radius: 20px;
+    height: 70px;
+    width: 85px;
+}
+

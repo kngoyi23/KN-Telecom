@@ -1,0 +1,49 @@
+
+/* ========================= ALL DIVs ====================================*/
+
+.nonConfirmation_AccountCreation_page_div{
+
+     background-image: url("../images/Non_Confirmation_AccountCreation_IMG.png");
+    min-height: 100vh;
+    width: 100vw;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 8vh;
+
+}
+
+.buttons_div{
+    display: flex;
+    flex-direction: column;
+
+    margin-top: 47vh;
+    gap: 7px;
+}
+
+.title_div{
+    position: absolute;
+    top: 80%;
+}
+
+.reasons_for_non_creation_div{
+    position: absolute;
+    top: 85%;
+    left: 35%;
+}
+
+/* ========================= ALL TXTs ====================================*/
+
+h2{
+    font-size: 25px;
+    color: white;
+}
+
+h1, h3 {
+    color: azure;
+}

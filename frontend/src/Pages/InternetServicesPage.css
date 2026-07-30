@@ -1,0 +1,94 @@
+
+
+/* ========================= ALL DIVs ====================================*/
+
+.internet_services_page_div{
+    background-image: url("../images/InternetServicesPage_IMG.png");
+    min-height: 100vh;
+    width: 100vw;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 32vh;
+    align-items: center;
+
+}
+
+.packages_table_div{
+    margin-top: 60px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.description_box{
+    margin-top: 20px;
+    color: #2450A7;
+}
+
+.internet_desc_div{
+    position: absolute;
+    top: 48%;
+    background: white;
+    width: 50%;
+    height: 20%;
+    border-radius: 15px;
+    border: solid #2450A7;
+}
+
+/* ========================= ALL TXTs ====================================*/
+
+h2{
+    font-size: 25px;
+    color: black;
+}
+
+h1, h2, h3 {
+    color: azure;
+}
+
+.desc_box_txt{
+    color:#2450A7;
+}
+
+.top_msg_txt{
+    color: #2450A7;
+    margin-bottom: 20px;
+}
+
+/* ========================= ALL TABLEs ====================================*/
+
+.internet_packages_table{
+    border: 3px solid #2450A7;
+    background: white;
+    border-collapse: separate;
+    border-spacing: 2px;
+    width: 600px;
+    table-layout: fixed;
+    border-radius: 10px;
+    overflow: hidden;
+    
+}
+
+.internet_packages_table th, 
+.internet_packages_table td {
+    border: 3px solid #2450A7;
+    padding: 10px;
+    text-align: left;
+    color: #2450A7;
+}
+
+/* ========================= ALL BUTTONs ====================================*/
+.description_bttn{
+    font-size: 10px;
+    font-weight: bold;
+}
+
+.back_home_bttn{
+    margin-top: 10px;
+}

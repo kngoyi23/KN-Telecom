@@ -1,0 +1,171 @@
+
+
+/* ========================= ALL DIVs ====================================*/
+
+.available_phones_page_div{
+    background-image: url("../images/Available_Phones_IMG.png");
+    min-height: 100vh;
+    overflow-x: hidden;
+    width: 100%;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 10px;
+
+    position: relative;
+
+}
+
+.back_home_bttn_avphones_div{
+    margin-top: -50px;
+}
+
+.bttns_div{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-left: 10px;
+    margin-top: 70px;
+    gap: 10px;
+}
+
+.phone_img_div{
+    display: flex;
+    flex-direction: column;
+}
+
+.bttns_col_div{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 390px;
+}
+
+.col_div1{
+    display: flex;
+    flex-direction: column;
+    margin-top: 10px;
+    margin-left: 15px;
+}
+
+.col_div2{
+    display: flex;
+    flex-direction: column;
+    margin-top: 10px;
+    margin-right: 15px;
+}
+
+.msg_middle_div{
+    position: absolute;
+    top: 40px;
+    left: 55%;
+
+    transform: translateX(-61%);
+
+    width: 380px;
+    z-index: 5;
+}
+
+.phone_row{
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.hidden_box_div{
+    width: 350px;
+    height: 300px;
+    padding: 12px;
+    background: white;
+    border-radius: 10px;
+    border: 2px solid #ccc;
+    margin-right: -100px;
+}
+
+.phone_img_div,
+.phone_row,
+.descript_bttn {
+    position: relative;
+    z-index: 20;
+}
+
+.phone_title_div{
+    background: #2450a7;
+    margin-left: -11px;
+    margin-top: 5px;
+    width: 80px;
+    border-radius: 8px;
+}
+
+.phone_title_div2{
+    background: #2450a7;
+    margin-right: -11px;
+    margin-top: 5px;
+    width: 80px;
+    border-radius: 8px;
+}
+
+.page_change_bttns_div{
+    margin-top: -100px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.page_change_bttns_div{
+    position: absolute;
+    top: 90%;
+    left: 41%;
+}
+
+/* ========================= ALL TXTs ====================================*/
+
+h2{
+    font-size: 25px;
+    color: black;
+}
+
+h1, h3 {
+    color: azure;
+}
+
+.phone_title_txt{
+    color: white;
+    margin-top: 10px;
+    font-size: 15px;
+}
+
+
+/* ========================= ALL IMGs ====================================*/
+
+.phone_img{
+    width: 130px;
+    border-radius: 9px;
+}
+
+/* ========================= ALL BTTNs ====================================*/
+
+.descript_bttn{
+    width: 130px;
+    border: 3px solid white;
+    margin-bottom: 9px;
+}
+
+.back_home_bttn{
+    position: absolute;
+    border: 3px solid white;
+    top: 83%;
+    left:38%; 
+}
+
+.phone_plan_select_bttn{
+    position: absolute;
+    border: 3px solid white;
+    top: 75%;
+    left: 42%;
+}

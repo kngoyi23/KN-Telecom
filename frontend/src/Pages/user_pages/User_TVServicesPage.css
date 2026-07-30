@@ -1,0 +1,185 @@
+
+
+/* ========================= ALL DIVs ====================================*/
+
+.User_MobileServicesPage_main_div{
+    background-image: url("../../images/TVServicesPage_IMG.png");
+    min-height: 100vh;
+    width: 100vw;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: row;
+
+    gap: 32vh;
+
+}
+
+.user_tv_plans_menu_div{
+    display: flex;
+    flex-direction: row;
+    position: absolute;
+    top: 2%;
+    left: 12%;
+    width: 80%;
+    gap: 10px;
+}
+
+.user_tv_plan_desc_div{
+    position: absolute;
+    background: black;
+    top: 22%;
+    left: 17%;
+    width: 70%;
+    height: 28%;
+    border-radius: 15px;
+}
+
+.tv_nav_div{
+    position: absolute;
+    top: 70%;
+    left: 28%;
+    display: flex;
+    flex-direction: row;
+    gap: 190px;
+}
+
+.tv_bottom_bttns_div{
+    position: absolute;
+    top: 65%;
+    left: 45%;
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.tv_cart_popMsg_div{
+    position: fixed;
+    top: 55%;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 9999;
+
+    min-width: 320px;
+    padding: 16px 24px;
+
+    background-color: white;
+    color: black;
+
+    border: 2px solid black;
+    border-radius: 10px;
+
+    text-align: center;
+    font-weight: bold;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);;
+}
+
+.tv_cart_popMsg_div p {
+    margin: 0;
+}
+
+
+
+
+/* ========================= ALL TXTs ====================================*/
+
+h2{
+    font-size: 25px;
+    color: black;
+}
+
+h1, h3 {
+    color: azure;
+}
+
+.tv_plan_desc_txt{
+    color: azure;
+}
+
+.back_home_bttn_txt{
+    margin-top: 5px;
+}
+
+/* ========================= ALL BTTNs ====================================*/
+
+.user_back_home_bttn{
+    width: 150px;
+    border-radius: 15px;
+}
+
+.user_back_home_tv_bttn{
+    width: 150px;
+    border-radius: 15px;
+    border: solid white;
+}
+
+.user_back_serv_bttn{
+    width: 150px;
+    border-radius: 15px;
+    border: solid white;
+}
+
+.user_back_cart_bttn{
+    width: 150px;
+    height: 80px;
+    border-radius: 15px;
+    border: solid white;
+}
+
+.user_tv_add_serv_bttn_last{
+    margin-top: -10px;
+    font-weight: bold;
+}
+
+.user_tv_add_serv_bttn{
+    cursor: pointer;
+    margin-top: -10px;
+    font-weight: bold;
+}
+
+.user_tv_add_serv_bttn:disabled {
+    cursor: default;
+    opacity: 0.6;
+}
+
+/* ========================= ALL BTTNs ====================================*/
+
+.user_back_home_bttn_txt{
+    margin-top: 5px;
+}
+
+.tv_cart{
+    font-size: 30px;
+    margin-top: -5px;
+    margin-bottom: -15px;
+}
+
+
+/* ========================= ALL popups ====================================*/
+
+.service_added_popup{
+    width: 450px;
+    border-radius: 18px;
+}
+
+.service_added_popup .swal2-title {
+    color: #2450A7;
+}
+
+.service_added_popup .swal2-success-line-tip, 
+.service_added_popup .swal2-success-line-long {
+    background-color: #2450A7 !important;
+}
+
+.service_added_popup .swal2-success-ring {
+    border-color: #2450A7 !important;
+}
+
+.service_added_popup .swal2-html-container {
+    color: #2450A7;
+}

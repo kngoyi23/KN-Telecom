@@ -1,0 +1,87 @@
+
+
+/* ========================= ALL DIVs ====================================*/
+
+.Services_details_page_div{
+    background-image: url("./user_Pages_IMGs/Services_details_page_IMG.png");
+    min-height: 100vh;
+    width: 100vw;
+
+    background-size: 100% auto;
+    background-position: top center;
+    background-repeat: no-repeat;
+
+    background-color: #053bb7;
+
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+
+    gap: 32vh;
+}
+
+.the_two_tables_div{
+    width: 95%;
+    position: absolute;
+    top: 22%;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.device_to_plan_table_div{
+    margin-top: 50px;
+}
+
+.serv_user_nav_div1{
+    display: flex;
+    gap: 10px;
+    position: absolute;
+    top: 1%;
+    left: 62%;
+}
+
+/* ========================= ALL TXTs ====================================*/
+
+.services_details_txt{
+    color: white;
+}
+
+.services_details_4_phone_txt{
+    color: white;
+}
+
+.service_details_error{
+    color: white;
+    background-color: rgba(180, 0, 0, 0.8);
+    padding: 12px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+/* ========================= ALL IMGs ====================================*/
+
+
+
+/* ========================= ALL TABLEs ====================================*/
+.reg_services_table,
+.device_to_plan_table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    border: 1px solid white;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.reg_services_table th, 
+.reg_services_table td, 
+.device_to_plan_table th, 
+.device_to_plan_table td {
+    border: 1px solid white;
+    padding: 12px;
+}
+
+
+
+
+

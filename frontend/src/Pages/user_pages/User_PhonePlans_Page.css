@@ -1,0 +1,276 @@
+
+/* ========================= ALL DIVs ====================================*/
+
+.user_phone_plans_page_main_div{
+
+    background-image: url("../../images/Available_PhonePlans_IMG.png");
+    min-height: 100vh;
+    width: 100vw;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 8vh;
+
+}
+
+.user_buttons_div{
+    display: flex;
+    flex-direction: column;
+
+    margin-top: 47vh;
+    gap: 7px;
+}
+
+.user_main_msg_div{
+    display: flex;
+    margin-top: 20px;
+    margin-left: 10px;
+}
+
+.user_plans_bttns_div{
+    margin-top: -60px;
+    margin-left: 20px;
+    display: flex;
+    flex-direction: column;
+    width: 250px;
+    gap: 10px;
+}
+
+.user_add_features_bttn_div{
+    position: absolute;
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    left: 400px;
+    bottom: 20px;
+}
+
+.user_hidden_desc_div{
+    display: flex;
+    flex-direction: column;
+}
+
+.user_entire_phone_plan_div{
+    position: relative;
+    display: inline-block;
+    gap: 5px;
+}
+
+.user_plan_desc_div{
+    position: absolute;
+    width: 550px;
+    background: white;
+    height: 200px;
+    border-radius: 10px;
+    left: -330px;
+    top: -100px;
+    border: solid #2450A7;
+}
+
+.user_plan_desc_div1{
+    position: absolute;
+    width: 550px;
+    background: white;
+    height: 150px;
+    border-radius: 10px;
+    left: -330px;
+    top: -100px;
+    border: solid #2450A7;
+}
+
+.user_plan_desc_div2{
+    position: absolute;
+    width: 550px;
+    background: white;
+    height: 180px;
+    border-radius: 10px;
+    left: -330px;
+    top: -100px;
+    border: solid #2450A7;
+}
+
+.user_main_msg_desc_for_all_div{
+    position: absolute;
+    top: 300px ;
+    right: 300px;
+}
+
+.phone_plans_nav_bttns_div{
+    display: flex;
+    gap: 15px;
+    position: absolute;
+    left: 40%;
+    top: 10%;
+}
+
+.device_popup_overlay_div{
+    position: fixed;
+    top: 0; 
+    left: 0; 
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    z-index: 1000;
+}
+
+.device_popup_div{
+    position: relative;
+    width: 90%;
+    max-width: 400px;
+    padding: 30px;
+    border-radius: 12px;
+    background-color: white;
+    text-align: center;
+
+    border: solid #2450A7;
+}
+
+.device_popup_options_div{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+
+/* ========================= ALL TXTs ====================================*/
+
+.user_phone_title_txt{
+    color: white;
+}
+
+h2{
+    font-size: 25px;
+    color: black;
+}
+
+h1 {
+    color: azure;
+}
+
+.user_main_msg_txt{
+    margin-left: 10px;
+    margin-top: 10px;
+    color: #2450A7;
+}
+
+.user_desc_txt{
+    color: #2450A7;
+}
+
+.add_internetService_Txt{
+    margin-top: 4px;
+}
+
+/* ========================= ALL BTTNs ====================================*/
+
+.user_plan_bttn{
+   color: white !important; 
+}
+
+.user_backHome_bttn{
+    margin-top: 10px;
+    height: 80px;
+}
+
+.user_add_features_bttn{
+    border: 5px solid white;
+}
+
+.add_internetService_bttn{
+    height: 50px;
+}
+
+.device_popup_close_bttn{
+    position: absolute;
+    top: 10px;
+    right: 12px;
+
+    border: none;
+    background: none;
+    font-size: 20px;
+    cursor: pointer;
+
+    background-color: #555555;
+}
+
+.device_popup_option_bttn{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    width: 100%;
+    padding: 15px;
+
+    border: 2px solid #cccccc;
+    border-radius: 8px;
+    background-color: white;
+
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.device_popup_option_bttn:hover {
+    border-color: #555555;
+}
+
+.device_popup_option_bttn.selected_device {
+    border-color: #2450A7;
+    background-color: #2450A7;
+}
+
+.selected_device_txt {
+    font-weight: bold;
+}
+
+.device_popup_confirm_bttn{
+    width: 100%;
+    padding: 12px;
+
+    border: none;
+    border-radius: 8px;
+    background-color: #2450A7;
+    color: white;
+
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.device_popup_confirm_bttn:disabled {
+    background-color: #aaaaaa;
+    cursor: not-allowed;
+}
+
+/* ========================= ALL popups ====================================*/
+
+.service_added_popup{
+    width: 450px;
+    border-radius: 18px;
+}
+
+.service_added_popup .swal2-title {
+    color: #2450A7;
+}
+
+.service_added_popup .swal2-success-line-tip, 
+.service_added_popup .swal2-success-line-long {
+    background-color: #2450A7 !important;
+}
+
+.service_added_popup .swal2-success-ring {
+    border-color: #2450A7 !important;
+}
+
+.service_added_popup .swal2-html-container {
+    color: #2450A7;
+}

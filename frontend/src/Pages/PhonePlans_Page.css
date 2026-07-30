@@ -1,0 +1,119 @@
+
+/* ========================= ALL DIVs ====================================*/
+
+.phone_plans_page_main_div{
+
+    background-image: url("../images/Available_PhonePlans_IMG.png");
+    min-height: 100vh;
+    width: 100vw;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 8vh;
+
+}
+
+.buttons_div{
+    display: flex;
+    flex-direction: column;
+
+    margin-top: 47vh;
+    gap: 7px;
+}
+
+.main_msg_div{
+    display: flex;
+    margin-top: 20px;
+    margin-left: 10px;
+}
+
+.plans_bttns_div{
+    margin-top: -60px;
+    margin-left: 20px;
+    display: flex;
+    flex-direction: column;
+    width: 250px;
+    gap: 10px;
+}
+
+.add_features_bttn_div{
+    position: absolute;
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    left: 400px;
+    bottom: 20px;
+}
+
+.hidden_desc_div{
+    display: flex;
+    flex-direction: column;
+}
+
+.entire_phone_plan_div{
+    position: relative;
+    display: inline-block;
+    gap: 5px;
+}
+
+.plan_desc_div{
+    position: absolute;
+    width: 550px;
+    background: white;
+    height: 150px;
+    border-radius: 10px;
+    left: -300px;
+    top: -120px;
+    border: solid #2450A7;
+}
+
+.main_msg_desc_for_all_div{
+    position: absolute;
+    top: 300px ;
+    right: 300px;
+}
+
+/* ========================= ALL TXTs ====================================*/
+
+.phone_title_txt{
+    color: white;
+}
+
+h2{
+    font-size: 25px;
+    color: black;
+}
+
+h1 {
+    color: azure;
+}
+
+.main_msg_txt{
+    margin-left: 10px;
+    margin-top: 10px;
+    color: #2450A7;
+}
+
+.desc_txt{
+    color: #2450A7;
+}
+
+/* ========================= ALL BTTNs ====================================*/
+
+.plan_bttn{
+   color: white !important; 
+}
+
+.backHome_bttn{
+    margin-top: 10px;
+    height: 80px;
+}
+
+.add_features_bttn{
+    border: 5px solid white;
+}

@@ -1,0 +1,90 @@
+
+
+/* ========================= ALL DIVs ====================================*/
+
+.comp_services_page_div{
+    background-image: url("../images/comp_services_page_img.png");
+    min-height: 100vh;
+    width: 100%;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 32vh;
+
+}
+
+.title_div{
+    margin-top: 30px;
+    color: #144896;
+    margin-left: -100px;
+}
+
+.addon_div{
+    margin-top: 100px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; /* to put items of div on left-side*/
+    margin-left: 10px;
+    gap: 10px;
+    font-weight: bold;
+    
+}
+
+.side_panel{
+    position: absolute;
+
+    left: 150px; /* places div to the right of the button */
+    top: 0; 
+    transform: translateY(-50%);
+
+    width: 520px;
+    height: 150px;
+    padding: 15px;
+
+    background: azure;
+    border: 2px solid black;
+    border-radius: 10px;
+
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    z-index: 100;
+    color: black;
+
+    margin-top: 15px;
+    margin-left: 57px;
+
+}
+
+.button_div{
+    position: relative;
+    display: inline-block;
+    font-size: 15px;
+}
+
+.msg_div{
+    margin-bottom: 10px;
+    margin-top: 55px;
+}
+
+.back_home_bttn_div{
+    position: absolute;
+    top: 90%;
+    left: 50%;
+}
+
+/* ========================= ALL TXTs ====================================*/
+
+h2, h3, h4{
+    font-size: 25px;
+    color: #144896;
+    font-size: 15px;
+}
+
+h1 {
+    color: azure;
+}

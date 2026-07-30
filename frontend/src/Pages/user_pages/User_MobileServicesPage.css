@@ -1,0 +1,137 @@
+
+
+/* ========================= ALL DIVs ====================================*/
+
+.user_mobile_services_page_div{
+    background-image: url("../../images/MobileServicesPage_img.png");
+    min-height: 100vh;
+    overflow-x: hidden;
+    width: 100%;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 32vh;
+
+}
+
+.user_main_bttns_div{
+    margin-top: 15vh;
+    display: flex;
+    flex-direction: row;
+    gap: 50vw;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.user_phone_bttns_div{
+    position: absolute;
+    top: 70%;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.user_backHome_bttn_mobile_div{
+    margin-top: 610px;
+}
+
+.mobile_service_cart_div{
+    display: flex;
+    gap: 10px;
+    margin-left: auto;
+    margin-right: 15px;
+    margin-top: -100px;
+}
+
+.user_mobile_nav_bttns_div{
+    margin-top: 20px;
+}
+
+.internet_nav_bttns_div{
+    display: flex;
+    gap: 15px;
+    position: absolute;
+    left: 5%;
+    top: 85%;
+}
+
+.internet_cart_popMsg_div{
+    position: fixed;
+    top: 69%;
+    left: 24%;
+    transform: translateX(-50%);
+    z-index: 9999;
+
+    min-width: 320px;
+    padding: 16px 24px;
+
+    background-color: white;
+    color: black;
+
+    border: 2px solid #2450A7;
+    border-radius: 10px;
+
+    text-align: center;
+    font-weight: bold;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.internet_cart_popMsg_div p {
+    margin: 0;
+    color: #2450A7;
+}
+
+/* ========================= ALL TXTs ====================================*/
+
+h2{
+    font-size: 25px;
+    color: black;
+}
+
+h1, h3 {
+    color: azure;
+}
+
+/* ========================= ALL BTTNs ====================================*/
+
+.user_backHome_bttn{
+    border: 5px solid white;
+}
+
+.user_phone_bttn{
+    border: 5px solid white;
+}
+
+.user_plan_bttn{
+    border: 5px solid white;
+}
+
+.user_backHome_bttn_mobile_div{
+    position: absolute;
+    ;
+}
+
+.service_navBttn{
+    border: 3px solid white;
+    height: 75px;
+}
+
+.cart_navBttn{
+    border: 3px solid white;
+    height: 75px;
+}
+
+.internet_addServ_bttn{
+    cursor: pointer;
+}
+
+.internet_addServ_bttn:disabled{
+    cursor: default;
+    opacity: 0.6;
+}

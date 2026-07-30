@@ -1,0 +1,48 @@
+
+
+/* ========================= ALL DIVs ====================================*/
+
+.mobile_services_page_div{
+    background-image: url("../images/MobileServicesPage_img.png");
+    min-height: 100vh;
+    overflow-x: hidden;
+    width: 100%;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 32vh;
+
+}
+
+.main_bttns_div{
+    margin-top: 15vh;
+    display: flex;
+    flex-direction: row;
+    gap: 50vw;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* ========================= ALL TXTs ====================================*/
+
+h2{
+    font-size: 25px;
+    color: black;
+}
+
+h1, h3 {
+    color: azure;
+}
+
+/* ========================= ALL TXTs ====================================*/
+
+.backHome_bttn{
+    margin-top: 100px;
+    border: 5px solid white;
+}
+

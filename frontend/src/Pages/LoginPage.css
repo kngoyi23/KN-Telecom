@@ -1,0 +1,91 @@
+input{
+    height: 20px;
+}
+
+/* ========================= ALL DIVs ====================================*/
+
+.loginPage_div{
+    background-image: url("../images/LoginPage.png");
+    min-height: 100vh;
+    overflow-x: hidden;
+    width: 100%;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 15px;
+}
+
+.login_inputs_div{
+    background: white;
+    position: absolute;
+    left: 40%;
+    width: 35%;
+    height: 35%;
+    top: 37%;
+    left: 33%;
+    border-radius: 15px;
+}
+
+.login_input_pass_div{
+    margin-top: 15px;
+}
+
+.login_input_user_div{
+    margin-top: 50px;
+}
+
+.bttns_div{
+    position: absolute;
+    top:65%;
+    left: 45%;
+}
+
+.backHome_login_bttn_div{
+    position: absolute;
+    top: 120%;
+    left: -35%;
+    width: 150%;
+}
+
+/* ========================= ALL TXTs ====================================*/
+
+.msg_txt{
+    color: #2450a7;
+    margin-top: 30px;
+}
+
+.smiley_txt{
+    margin-top: 40px;
+    font-size: 70px;
+}
+
+/* ========================= ALL BTTNs ====================================*/
+
+.login_bttn{
+    border: 5px solid white;
+}
+
+.backHome_login_bttn{
+    width: 140px;
+    border: 5px solid white ;
+}
+
+/* ========================= ALL swal-popup box ====================================*/
+
+.login_success_popup .swal2-success-ring {
+    border: 3px solid #2450a7 !important;
+}
+
+.login_success_popup .swal2-success-line-tip, 
+.login_success_popup .swal2-success-line-long {
+    background-color: #2450a7 !important;
+}
+
+.login_error_popup {
+    width: 500px;
+}

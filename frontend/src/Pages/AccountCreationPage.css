@@ -1,0 +1,66 @@
+
+/* ========================= ALL DIVs ====================================*/
+
+
+.AccountCreationPage_div{
+    background-image: url("../images/AccountCreationPage_IMG.png");
+    min-height: 100vh;
+    overflow-x: hidden;
+    width: 100%;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 10px;
+
+    position: relative;
+
+}
+
+.phone_border_img_div{
+    position: relative;
+    height: 100px;
+}
+
+.phone_content_div{
+    background: white;
+    width: 305px;
+    height: 470px;
+    position: absolute;
+
+    top: 235%;
+    left: 32%;
+
+    border-radius: 10px;
+    
+}
+
+.submit_backHome_bttns_div{
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    top: 60%;
+    left: 42%;
+}
+
+.user_info_entry_form{
+    margin-top: 15px;
+}
+
+/* ========================= ALL IMGs ====================================*/
+
+.phone_border_img{
+    height: 800px;
+}
+
+/* ========================= ALL IMGs ====================================*/
+
+.DOB_txt{
+    color: #2450a7;
+    margin-bottom: 5px;
+}
