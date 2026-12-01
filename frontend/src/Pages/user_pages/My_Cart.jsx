@@ -231,6 +231,10 @@ function My_Cart() {
         );
 
         const internetServicesData = await internetServicesResponse.json();
+        //below: check what backend returns for logged in cx
+        console.log("Internet cart API response:", internetServicesData);
+        //below: check services that will be displayed
+        console.log("Internet services array:", internetServicesData.internetServices);
         console.log(
           "Internet services status:",
           internetServicesResponse.status,
@@ -281,7 +285,7 @@ function My_Cart() {
   }, []);
 
   //=============== Function: remove item from cart ==========================
-  const removeCartItem = async (serviceType, serviceName) => {
+  const removeCartItem = async (serviceType, serviceName, cartItemId = null) => {
     try {
         setErrorMessage("");
       const response = await fetch("http://localhost:5053/removeItemFromCart", {
@@ -293,6 +297,7 @@ function My_Cart() {
         body: JSON.stringify({
           serviceType,
           serviceName,
+          cartItemId, // --> unique ID of the selected cart item 
         }),
       },
     );
@@ -320,20 +325,32 @@ function My_Cart() {
 
       //remove device service
       else if (normalizedType.includes("device")) {
-        setPhones((currentPhones) =>
-          currentPhones.filter((phone) => phone.deviceName !== serviceName),
+        //below: remove only the selected phone using it's unique cart ID
+        setPhones((currentPhones) => 
+          currentPhones.filter(
+            (phone) => 
+              Number(phone.cartDeviceId) !== Number(data.removedDeviceId)
+          )
+        );
+        //below: remove mobile plan associated with the deleted cart phone
+        setPhoneServices((currentServices) => 
+          currentServices.filter(
+            (service) => !(
+              service.phoneSource === "CART_PHONE" && 
+              Number(service.cartDeviceId) === Number(data.removedDeviceId)
+            )
+          )
         );
       }
 
       //remove mobile service
       else if (normalizedType.includes("mobile")) {
-        setPhoneServices((currentServices) =>
+       //below: identify mobile plan using its unique cart ID 
+       setPhoneServices((currentServices) => 
           currentServices.filter(
-            (service) => !(
-                service.serviceType === serviceType && 
-                service.serviceName === serviceName 
-            ),
-          ),
+            (service) => 
+              Number(service.cartItemId) !== Number(data.removedMobilePlanId)
+          )
         );
       }
 
@@ -442,7 +459,11 @@ function My_Cart() {
                   <button
                     className="remove_bttn"
                     onClick={() =>
-                      removeCartItem("Device", phone.deviceName)
+                      removeCartItem(
+                        "Device", 
+                        phone.deviceName,
+                        phone.cartDeviceId
+                      )
                     }
                   >
                     <span className="remove_bttn">
@@ -462,7 +483,11 @@ function My_Cart() {
                   <button
                     className="remove_bttn"
                     onClick={() =>
-                      removeCartItem(service.serviceType, service.serviceName)
+                      removeCartItem(
+                        service.serviceType, 
+                        service.serviceName,
+                        service.cartItemId
+                      )
                     }
                   >
                     <h4 className="remove_txt">Remove</h4>

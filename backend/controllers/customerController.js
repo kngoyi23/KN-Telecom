@@ -1,3 +1,5 @@
+// customerController.js
+
 // Task Explanation:
 //                  creating the API (customerController) that will be the
 //                  Controller (MVC).
@@ -5,6 +7,7 @@
 //  db.query() --> to execute SQL statements, we already connected the db
 
 const db = require("../db");
+const bcrypt = require("bcrypt"); // to cover up passowrds chars
 
 //******** FUNCTION-below: get retrieving all customers
 const getAllCustomers = (req, res) => {
@@ -20,8 +23,7 @@ const getAllCustomers = (req, res) => {
 };
 
 //******** FUNCTION-below: creating a customer, updates the table
-const createCustomer = (req, res) => {
-  console.log(req.body);
+const createCustomer = async (req, res) => {
   const {
     email,
     username,
@@ -32,7 +34,19 @@ const createCustomer = (req, res) => {
     phone_number,
   } = req.body; // req.body gets whatever came from fetch() in frontend
 
-  const sql = `
+  if (typeof password !== "string" || password.length === 0) {
+    return res.status(400).json({
+      account_created: false,
+      message: "A password is required",
+    });
+  }
+
+  try {
+    // below: hashed password
+    const hashedPassword = await bcrypt.hash(password, 12);
+
+    // below: create customer in SQL
+    const sql = `
                     INSERT INTO customerCreationInfo 
                     (
                         email,
@@ -46,34 +60,42 @@ const createCustomer = (req, res) => {
                     
                     VALUES (?, ?, ?, ?, ?, ?, ?)
         `;
-
-  // below: execution of the above query
-  db.query(
-    sql,
-    [
-      email,
-      username,
-      password,
-      first_name,
-      last_name,
-      date_of_birth,
-      phone_number,
-    ],
-    (err, result) => {
-      if (err) {
-        console.log(err);
-        return res.status(500).json({
-          message: "Database error",
+    
+    // below: execution of the above query
+    db.query(
+      sql,
+      [
+        email,
+        username,
+        hashedPassword,
+        first_name,
+        last_name,
+        date_of_birth,
+        phone_number,
+      ],
+      (err, result) => {
+        if (err) {
+          console.error("Database error: ", err.code);
+          return res.status(500).json({
+            message: "Database error",
+          });
+        }
+        return res.json({
+          account_created: true,
+          message: "Customer Created",
+          customer_id: result.insertId,
         });
-      }
-      return res.json({
-        account_created: true,
-        message: "Customer Created",
-        customer_id: result.insertId,
-      });
-    },
-  );
-};
+      },
+    );
+  } catch (error) {
+    console.error("Password hasing failed");
+    return res.status(500).json({
+      account_created: false,
+      message: "Unable to create account",
+    });
+  }
+  };
+
 
 const validateCreation = (req, res) => {
   const { email, username, phone_number } = req.body;

@@ -66,7 +66,7 @@ function AccountCreationPage(){
             [event.target.name]: event.target.value //*** important */
         });
         //below: just to see on the browser-console what I am sending
-        console.log(event.target.name, event.target.value);
+        console.log("Button clicked");
     };
     // below: the function createAccount() sends data to back-end 
     const createAccount = (event) => {
